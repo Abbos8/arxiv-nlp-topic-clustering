@@ -1,0 +1,7 @@
+datasets
+sentence-transformers
+umap-learn
+hdbscan
+pandas
+numpy
+matplotlib
