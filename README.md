@@ -3,7 +3,7 @@
 arXiv platformasidagi NLP (Natural Language Processing) sohasiga oid ilmiy maqolalarni semantik embedding va klasterlash orqali avtomatik mavzu guruhlarga ajratuvchi loyiha.
 
 ## Loyiha haqida
-
+This project is based on examples and concepts from the book Hands-On Large Language Models by Jay Alammar & Maarten Grootendorst."
 Bu loyiha quyidagi pipeline'ni amalga oshiradi:
 
 1. **Ma'lumot yuklash** — Hugging Face'dagi [`maartengr/arxiv_nlp`](https://huggingface.co/datasets/MaartenGr/arxiv_nlp) datasetidan maqola sarlavhalari va annotatsiyalari (abstracts) yuklanadi.
